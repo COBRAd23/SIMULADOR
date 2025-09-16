@@ -1,7 +1,7 @@
-// Constantes: Se usan para valores que no cambiarán, como el título del simulador.
+// Constantes el título del simulador.
 const TITULO_SIMULADOR = "Gestor de Tareas";
 
-// Array: Usaremos un array para guardar las tareas.
+// Array: para guardar las tareas.
 const tareas = [];
 
 // 1. Entrada de datos y procesamiento: `agregarTarea()`
